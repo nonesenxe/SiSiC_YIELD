@@ -1,0 +1,2862 @@
+{
+  "id": "cab27944360daf82fe511ab976674512fea79e65e85bf284db53415d12e5286a",
+  "file": "목표반영용(1).xlsx",
+  "rows": [
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!D4"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.5,
+      "source": "Sheet1!E4"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!F4"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!G4"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!H4"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.5,
+      "source": "Sheet1!I4"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.6,
+      "source": "Sheet1!J4"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.4,
+      "source": "Sheet1!K4"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!L4"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!M4"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!N4"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!O4"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!P4"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!Q4"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!R4"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!S4"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!T4"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.5,
+      "source": "Sheet1!D11"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.8,
+      "source": "Sheet1!E11"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.5,
+      "source": "Sheet1!F11"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!G11"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!H11"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 2.0,
+      "source": "Sheet1!I11"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.9,
+      "source": "Sheet1!J11"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.5,
+      "source": "Sheet1!K11"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.5,
+      "source": "Sheet1!L11"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.5,
+      "source": "Sheet1!M11"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.4,
+      "source": "Sheet1!N11"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!O11"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!P11"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!Q11"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!R11"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!S11"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!T11"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!D16"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!E16"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!F16"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!G16"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!H16"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.4,
+      "source": "Sheet1!I16"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!J16"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!K16"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!L16"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!M16"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!N16"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!O16"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!P16"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!Q16"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!R16"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!S16"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!T16"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!D20"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.4,
+      "source": "Sheet1!E20"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!F20"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!G20"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.0,
+      "source": "Sheet1!H20"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.4,
+      "source": "Sheet1!I20"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.4,
+      "source": "Sheet1!J20"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.3,
+      "source": "Sheet1!K20"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!L20"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!M20"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.2,
+      "source": "Sheet1!N20"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!O20"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!P20"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!Q20"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.1,
+      "source": "Sheet1!R20"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.0,
+      "source": "Sheet1!S20"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "전체",
+      "value": 1.0,
+      "source": "Sheet1!T20"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!D24"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.8,
+      "source": "Sheet1!E24"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!F24"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!G24"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!H24"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.8,
+      "source": "Sheet1!I24"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.8,
+      "source": "Sheet1!J24"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.7,
+      "source": "Sheet1!K24"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!L24"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!M24"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!N24"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!O24"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!P24"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!Q24"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!R24"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.6,
+      "source": "Sheet1!S24"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "전체",
+      "value": 0.5,
+      "source": "Sheet1!T24"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.7,
+      "source": "Sheet1!D9"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 3.3,
+      "source": "Sheet1!E9"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.8,
+      "source": "Sheet1!F9"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.4,
+      "source": "Sheet1!G9"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.1,
+      "source": "Sheet1!H9"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 3.4,
+      "source": "Sheet1!I9"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 3.4,
+      "source": "Sheet1!J9"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 3.0,
+      "source": "Sheet1!K9"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.9,
+      "source": "Sheet1!L9"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.9,
+      "source": "Sheet1!M9"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.6,
+      "source": "Sheet1!N9"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.5,
+      "source": "Sheet1!O9"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.5,
+      "source": "Sheet1!P9"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.3,
+      "source": "Sheet1!Q9"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.2,
+      "source": "Sheet1!R9"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.1,
+      "source": "Sheet1!S9"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "전체",
+      "value": 2.1,
+      "source": "Sheet1!T9"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!D12"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.4,
+      "source": "Sheet1!E12"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!F12"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!G12"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!H12"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.4,
+      "source": "Sheet1!I12"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.4,
+      "source": "Sheet1!J12"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.4,
+      "source": "Sheet1!K12"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!L12"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!M12"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!N12"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!O12"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!P12"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!Q12"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!R12"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!S12"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!T12"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!D13"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!E13"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!F13"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!G13"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!H13"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!I13"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.6,
+      "source": "Sheet1!J13"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!K13"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!L13"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!M13"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!N13"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!O13"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!P13"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!Q13"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!R13"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!S13"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!T13"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 3.1,
+      "source": "Sheet1!D14"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 4.1,
+      "source": "Sheet1!E14"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 3.1,
+      "source": "Sheet1!F14"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.6,
+      "source": "Sheet1!G14"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.6,
+      "source": "Sheet1!H14"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 4.2,
+      "source": "Sheet1!I14"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 4.3,
+      "source": "Sheet1!J14"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 4.0,
+      "source": "Sheet1!K14"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 3.7,
+      "source": "Sheet1!L14"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.8,
+      "source": "Sheet1!M14"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.8,
+      "source": "Sheet1!N14"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.6,
+      "source": "Sheet1!O14"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.6,
+      "source": "Sheet1!P14"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.6,
+      "source": "Sheet1!Q14"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.6,
+      "source": "Sheet1!R14"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.6,
+      "source": "Sheet1!S14"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T3",
+      "value": 2.6,
+      "source": "Sheet1!T14"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.4,
+      "source": "Sheet1!D15"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.6,
+      "source": "Sheet1!E15"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.3,
+      "source": "Sheet1!F15"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.1,
+      "source": "Sheet1!G15"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.0,
+      "source": "Sheet1!H15"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.6,
+      "source": "Sheet1!I15"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.6,
+      "source": "Sheet1!J15"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.6,
+      "source": "Sheet1!K15"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.3,
+      "source": "Sheet1!L15"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.3,
+      "source": "Sheet1!M15"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.3,
+      "source": "Sheet1!N15"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.1,
+      "source": "Sheet1!O15"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.1,
+      "source": "Sheet1!P15"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.1,
+      "source": "Sheet1!Q15"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.0,
+      "source": "Sheet1!R15"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.0,
+      "source": "Sheet1!S15"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "CEL",
+      "difficulty": "T4",
+      "value": 4.0,
+      "source": "Sheet1!T15"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!D17"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!E17"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!F17"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!G17"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!H17"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!I17"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!J17"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!K17"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!L17"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!M17"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!N17"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!O17"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!P17"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!Q17"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!R17"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!S17"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!T17"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.6,
+      "source": "Sheet1!D18"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.8,
+      "source": "Sheet1!E18"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!F18"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!G18"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!H18"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.9,
+      "source": "Sheet1!I18"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.7,
+      "source": "Sheet1!J18"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.7,
+      "source": "Sheet1!K18"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!L18"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!M18"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!N18"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!O18"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!P18"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!Q18"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!R18"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!S18"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T2",
+      "value": 1.4,
+      "source": "Sheet1!T18"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!D19"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.6,
+      "source": "Sheet1!E19"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!F19"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!G19"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!H19"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.7,
+      "source": "Sheet1!I19"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.6,
+      "source": "Sheet1!J19"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.6,
+      "source": "Sheet1!K19"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!L19"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!M19"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!N19"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!O19"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!P19"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!Q19"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!R19"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!S19"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "FRTC",
+      "difficulty": "T3",
+      "value": 1.5,
+      "source": "Sheet1!T19"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!D21"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!E21"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!F21"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!G21"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!H21"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!I21"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!J21"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.3,
+      "source": "Sheet1!K21"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!L21"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!M21"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.2,
+      "source": "Sheet1!N21"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!O21"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!P21"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!Q21"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!R21"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!S21"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T1",
+      "value": 1.1,
+      "source": "Sheet1!T21"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!D22"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!E22"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!F22"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.1,
+      "source": "Sheet1!G22"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.0,
+      "source": "Sheet1!H22"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!I22"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!J22"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.5,
+      "source": "Sheet1!K22"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!L22"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.3,
+      "source": "Sheet1!M22"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.2,
+      "source": "Sheet1!N22"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.1,
+      "source": "Sheet1!O22"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.1,
+      "source": "Sheet1!P22"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.1,
+      "source": "Sheet1!Q22"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 1.0,
+      "source": "Sheet1!R22"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 0.9,
+      "source": "Sheet1!S22"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T2",
+      "value": 0.9,
+      "source": "Sheet1!T22"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.4,
+      "source": "Sheet1!D23"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.8,
+      "source": "Sheet1!E23"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.4,
+      "source": "Sheet1!F23"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.2,
+      "source": "Sheet1!G23"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.2,
+      "source": "Sheet1!H23"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.8,
+      "source": "Sheet1!I23"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.8,
+      "source": "Sheet1!J23"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.8,
+      "source": "Sheet1!K23"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.4,
+      "source": "Sheet1!L23"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.4,
+      "source": "Sheet1!M23"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.4,
+      "source": "Sheet1!N23"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.2,
+      "source": "Sheet1!O23"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.2,
+      "source": "Sheet1!P23"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.2,
+      "source": "Sheet1!Q23"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.2,
+      "source": "Sheet1!R23"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.2,
+      "source": "Sheet1!S23"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "대구경",
+      "difficulty": "T3",
+      "value": 1.2,
+      "source": "Sheet1!T23"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!D25"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.8,
+      "source": "Sheet1!E25"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!F25"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!G25"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.6,
+      "source": "Sheet1!H25"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.8,
+      "source": "Sheet1!I25"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.8,
+      "source": "Sheet1!J25"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.8,
+      "source": "Sheet1!K25"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!L25"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!M25"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!N25"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!O25"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!P25"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!Q25"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!R25"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.7,
+      "source": "Sheet1!S25"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T1",
+      "value": 0.6,
+      "source": "Sheet1!T25"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.7,
+      "source": "Sheet1!D26"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.8,
+      "source": "Sheet1!E26"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.6,
+      "source": "Sheet1!F26"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.6,
+      "source": "Sheet1!G26"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.5,
+      "source": "Sheet1!H26"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.8,
+      "source": "Sheet1!I26"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.8,
+      "source": "Sheet1!J26"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.7,
+      "source": "Sheet1!K26"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.7,
+      "source": "Sheet1!L26"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.6,
+      "source": "Sheet1!M26"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.6,
+      "source": "Sheet1!N26"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.6,
+      "source": "Sheet1!O26"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.6,
+      "source": "Sheet1!P26"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.6,
+      "source": "Sheet1!Q26"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.6,
+      "source": "Sheet1!R26"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.4,
+      "source": "Sheet1!S26"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T2",
+      "value": 0.4,
+      "source": "Sheet1!T26"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!D27"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.7,
+      "source": "Sheet1!E27"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!F27"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!G27"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.4,
+      "source": "Sheet1!H27"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.7,
+      "source": "Sheet1!I27"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.7,
+      "source": "Sheet1!J27"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.7,
+      "source": "Sheet1!K27"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.6,
+      "source": "Sheet1!L27"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!M27"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!N27"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!O27"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!P27"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!Q27"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.5,
+      "source": "Sheet1!R27"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.4,
+      "source": "Sheet1!S27"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "일반 RING",
+      "difficulty": "T3",
+      "value": 0.4,
+      "source": "Sheet1!T27"
+    },
+    {
+      "period": "2026",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.7,
+      "source": "Sheet1!D28"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 3.3,
+      "source": "Sheet1!E28"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.8,
+      "source": "Sheet1!F28"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.4,
+      "source": "Sheet1!G28"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.1,
+      "source": "Sheet1!H28"
+    },
+    {
+      "period": "2026-01",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 3.4,
+      "source": "Sheet1!I28"
+    },
+    {
+      "period": "2026-02",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 3.4,
+      "source": "Sheet1!J28"
+    },
+    {
+      "period": "2026-03",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 3.0,
+      "source": "Sheet1!K28"
+    },
+    {
+      "period": "2026-04",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.9,
+      "source": "Sheet1!L28"
+    },
+    {
+      "period": "2026-05",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.9,
+      "source": "Sheet1!M28"
+    },
+    {
+      "period": "2026-06",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.6,
+      "source": "Sheet1!N28"
+    },
+    {
+      "period": "2026-07",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.5,
+      "source": "Sheet1!O28"
+    },
+    {
+      "period": "2026-08",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.5,
+      "source": "Sheet1!P28"
+    },
+    {
+      "period": "2026-09",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.3,
+      "source": "Sheet1!Q28"
+    },
+    {
+      "period": "2026-10",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.2,
+      "source": "Sheet1!R28"
+    },
+    {
+      "period": "2026-11",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.1,
+      "source": "Sheet1!S28"
+    },
+    {
+      "period": "2026-12",
+      "scope": "양산",
+      "product_group": "기타",
+      "difficulty": "Wafer",
+      "value": 2.1,
+      "source": "Sheet1!T28"
+    },
+    {
+      "period": "2026",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!D30"
+    },
+    {
+      "period": "2026-Q1",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 4.0,
+      "source": "Sheet1!E30"
+    },
+    {
+      "period": "2026-Q2",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!F30"
+    },
+    {
+      "period": "2026-Q3",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!G30"
+    },
+    {
+      "period": "2026-Q4",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.0,
+      "source": "Sheet1!H30"
+    },
+    {
+      "period": "2026-01",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 4.0,
+      "source": "Sheet1!I30"
+    },
+    {
+      "period": "2026-02",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 4.0,
+      "source": "Sheet1!J30"
+    },
+    {
+      "period": "2026-03",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 4.0,
+      "source": "Sheet1!K30"
+    },
+    {
+      "period": "2026-04",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!L30"
+    },
+    {
+      "period": "2026-05",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!M30"
+    },
+    {
+      "period": "2026-06",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!N30"
+    },
+    {
+      "period": "2026-07",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!O30"
+    },
+    {
+      "period": "2026-08",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!P30"
+    },
+    {
+      "period": "2026-09",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.5,
+      "source": "Sheet1!Q30"
+    },
+    {
+      "period": "2026-10",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.0,
+      "source": "Sheet1!R30"
+    },
+    {
+      "period": "2026-11",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.0,
+      "source": "Sheet1!S30"
+    },
+    {
+      "period": "2026-12",
+      "scope": "EP",
+      "product_group": "전체",
+      "difficulty": "전체",
+      "value": 3.0,
+      "source": "Sheet1!T30"
+    }
+  ]
+}

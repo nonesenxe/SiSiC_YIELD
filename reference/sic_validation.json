@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "파일": "증착실적.xlsx",
+      "원본 행": 6941,
+      "유효 LOT": 6930,
+      "시작": "2026-01-06",
+      "최종 일자": "2026-12-16",
+      "제외 행": 11
+    },
+    {
+      "파일": "반제품실적.xlsx",
+      "원본 행": 12510,
+      "유효 LOT": 12255,
+      "시작": "2026-01-01",
+      "최종 일자": "2026-12-19",
+      "제외 행": 255
+    },
+    {
+      "파일": "가공실적.xlsx",
+      "원본 행": 10923,
+      "유효 LOT": 10922,
+      "시작": "2026-01-01",
+      "최종 일자": "2026-12-19",
+      "제외 행": 1
+    },
+    {
+      "파일": "폐기이력.xlsx",
+      "원본 행": 1404,
+      "유효 LOT": 1404,
+      "시작": "2026-01-02",
+      "최종 일자": "2026-12-18",
+      "제외 행": 0
+    }
+  ],
+  "warnings": [
+    "가공 양산 외 (개발 층별 조회 가능): 2,275 LOT",
+    "가공 공식 제품군 외: 27 LOT",
+    "부적합 미분류: 1 LOT",
+    "Layer 위험 미확인: 169 LOT"
+  ],
+  "stage_metrics": {
+    "증착": {
+      "production": 13860,
+      "scrap": 14,
+      "input": 13874,
+      "rate": 0.10090817356205853,
+      "lots": 6937
+    },
+    "반제품": {
+      "production": 12255,
+      "scrap": 655,
+      "input": 12910,
+      "rate": 5.073586367157242,
+      "lots": 12812
+    },
+    "가공": {
+      "production": 8955,
+      "scrap": 505,
+      "input": 9460,
+      "rate": 5.338266384778013,
+      "lots": 9460
+    }
+  },
+  "total_rate": 10.231686260777673,
+  "excluded": {
+    "기준 공정경로 외": 34,
+    "완료일 없음 / 집계행": 6,
+    "동일 공정 LOT의 이전 실적": 227
+  },
+  "tests": "PASS",
+  "pptx_validation": {
+    "slides": 38,
+    "charts": 8,
+    "zip_integrity": "PASS",
+    "slide_geometry": "PASS",
+    "renderer": "shared SVG DOM verified; full browser unavailable"
+  },
+  "ui_validation": "Streamlit AppTest: all 7 menus, master save/reload PASS",
+  "storage_validation": "private snapshot pointer, conflict detection, permissions, Si namespace isolation PASS"
+}

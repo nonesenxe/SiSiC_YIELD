@@ -1,0 +1,53 @@
+'use strict';
+const RELEASE_ID='R09';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(v,d=0)=>v==null?'—':Number(v).toLocaleString('ko-KR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const colors=['#ed5157','#4b79cf','#eca064','#8ca7db','#5ca99b','#c9d0da'];
+const scales=new Map(),reportTables=new Map();let chartIndex=0,reportTableId=0,page='SiC',lastQuery={};
+function prettyPeriod(x){return x;}
+function toast(s){$('status').textContent=s;}
+function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function svgChart(chart,id,quantity=false){
+ const points=chart.points,W=Math.max(1000,chart.points.length*(chart.kind==='multi'?80:48)),H=330,L=55,R=quantity?65:25,T=25,B=86;let hi=0;
+ for(const p of points){hi=Math.max(hi,p.rate||0,p.target||0,...Object.values(p.stack||{}).filter(Number.isFinite))}
+ let auto=chart.unit==='mix'?110:Math.max(.5,Math.ceil(hi*1.25*2)/2),saved=scales.get(id)||{},lo=saved.min??0,max=saved.max??auto;
+ if(max<=lo)max=lo+1;const h=H-T-B,w=W-L-R,x=i=>L+w*(i+.5)/points.length,y=v=>T+h-(v-lo)/(max-lo)*h;
+ const peak=Math.max(1,...points.map(p=>Math.max(p.production,p.selected_scrap)));const qmax=saved.qmax||Math.ceil(peak*1.2),qy=v=>T+h-v/qmax*h;
+ let out=`<svg class="chartsvg" style="width:100%;min-width:${chart.kind==='multi'&&points.length>12?points.length*80+'px':chart.full_range&&points.length>24?points.length*48+'px':'0'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(chart.title)}"><defs><clipPath id="clip${id}"><rect x="${L}" y="${T}" width="${chart.kind==='stack'?W-L-5:w}" height="${h}"/></clipPath></defs>`;
+ for(let i=0;i<=5;i++){const v=lo+(max-lo)*i/5,Y=y(v);out+=`<line x1="${L}" y1="${Y}" x2="${W-R}" y2="${Y}" stroke="#e9eef5"/><text x="${L-9}" y="${Y+4}" text-anchor="end" font-size="11" fill="#718298">${fmt(v,1)}%</text>`;if(quantity)out+=`<text x="${W-R+7}" y="${Y+4}" font-size="10" fill="#8b9bb0">${fmt(qmax*i/5)}</text>`;}
+ const bw=Math.min(48,w/Math.max(1,points.length)*.55);
+ out+=`<g clip-path="url(#clip${id})">`;
+ for(let i=0;i<points.length;i++){const p=points[i];if(quantity){for(const [k,c,dx] of [['production','#dbe5f5',-bw/4],['selected_scrap','#95b6e5',bw/4]])out+=`<rect x="${x(i)+dx-bw/4}" y="${qy(p[k])}" width="${bw/2}" height="${T+h-qy(p[k])}" fill="${c}"><title>${esc(prettyPeriod(p.label))} ${k==='production'?'생산':'선택 폐기'} ${fmt(p[k])}</title></rect>`;}
+  else if(chart.kind==='stack'){let sum=0;const top=new Set(chart.legend.map((k,j)=>({k,j,v:p.stack[k]||0})).filter(z=>z.v>0).sort((a,b)=>b.v-a.v||a.j-b.j).slice(0,3).map(z=>z.k));for(let j=0;j<chart.legend.length;j++){const k=chart.legend[j],v=p.stack[k]||0,bottom=sum;sum+=v;const tip=p.label+' · '+p.start.slice(0,4)+'\n'+k+'\n'+fmt(v,2)+'%';out+=`<rect tabindex="0" data-tip="${esc(tip)}" aria-label="${esc(tip)}" x="${x(i)-bw/2}" y="${y(sum)}" width="${bw}" height="${Math.max(0,y(bottom)-y(sum))}" fill="${colors[j%colors.length]}"><title>${esc(k)} ${fmt(v,2)}%</title></rect>`;if(top.has(k))out+=`<text class="segment-label" pointer-events="none" x="${x(i)}" y="${(y(bottom)+y(sum))/2+3}" text-anchor="middle" font-size="11" font-weight="600" fill="${j>=3?'#26364b':'white'}">${fmt(v,2)}</text>`;}
+  }
+  if(chart.kind==='stack'&&p.rate!==null)out+=`<text x="${x(i)}" y="${Math.max(T+12,y(p.rate)-7)}" text-anchor="middle" font-size="13" font-weight="700" fill="#b42318">${fmt(p.rate,1)}%</text>`;
+  if(Number.isFinite(p.target))out+=`<line x1="${x(i)-bw/2}" x2="${x(i)+bw/2}" y1="${y(p.target)}" y2="${y(p.target)}" stroke="#3154e6" stroke-width="3" stroke-dasharray="2 3"><title>목표 ${fmt(p.target,2)}%</title></line>`;
+ }
+ if((chart.kind!=='stack'&&chart.kind!=='multi')||quantity){for(let i=0;i<points.length;i++){const p=points[i];if(p.rate===null)continue;if(i&&points[i-1].rate!==null&&points[i-1].grain===p.grain)out+=`<line x1="${x(i-1)}" y1="${y(points[i-1].rate)}" x2="${x(i)}" y2="${y(p.rate)}" stroke="#d92332" stroke-width="4"/>`;out+=`<circle cx="${x(i)}" cy="${y(p.rate)}" r="5" fill="#d92332" stroke="white" stroke-width="1.5"><title>${esc(prettyPeriod(p.label))} ${fmt(p.rate,1)}%</title></circle>`;}}
+ if(chart.kind==='multi'){for(let j=0;j<chart.legend.length;j++){const k=chart.legend[j],c=colors[j%colors.length];for(let i=0;i<points.length;i++){const p=points[i],v=p.stack[k];if(v==null)continue;const prev=i?points[i-1]:null;if(prev&&prev.stack[k]!=null&&prev.grain===p.grain)out+=`<line x1="${x(i-1)}" y1="${y(prev.stack[k])}" x2="${x(i)}" y2="${y(v)}" stroke="${c}" stroke-width="3"/>`;const tip=p.start+' ~ '+p.end+'\n'+k+' 자체 폐기율 '+fmt(v,2)+'%';out+=`<circle tabindex="0" data-tip="${esc(tip)}" cx="${x(i)}" cy="${y(v)}" r="4" fill="${c}" stroke="white"><title>${esc(tip)}</title></circle>`;}}}
+ if(chart.kind==='multi'){for(let i=0;i<points.length;i++){const labels=chart.legend.map((k,j)=>({k,j,v:points[i].stack[k]})).filter(a=>a.v!=null&&a.v>=lo&&a.v<=max).map(a=>({...a,at:y(a.v)})).sort((a,b)=>a.at-b.at);let last=T-8;for(const a of labels){a.ly=Math.max(T+9,a.at-10,last+17);last=a.ly;}if(labels.length&&last>T+h-9){const shift=last-(T+h-9);for(const a of labels)a.ly-=shift;}for(const a of labels){const c=colors[a.j%colors.length];out+=`<line x1="${x(i)}" y1="${a.at}" x2="${x(i)}" y2="${a.ly}" stroke="${c}" stroke-opacity=".5"/><rect x="${x(i)-27}" y="${a.ly-8}" width="54" height="16" rx="5" fill="white" fill-opacity=".94" stroke="${c}" stroke-opacity=".22"/><text class="trend-value" x="${x(i)}" y="${a.ly+4}" text-anchor="middle" font-size="11" font-weight="700" fill="${c}" pointer-events="none">${fmt(a.v,2)}%</text>`;}}}
+ out+='</g>';
+ for(let i=0;i<points.length;i++){const p=points[i];if(chart.kind!=='stack'&&p.rate!==null&&p.rate>=lo&&p.rate<=max)out+=`<text x="${x(i)}" y="${Math.max(T+10,y(p.rate)-10)}" text-anchor="middle" font-size="12" fill="#25394e">${fmt(p.rate,1)}%</text>`;if(Number.isFinite(p.target))out+=`<text class="target-value" x="${x(i)}" y="${H-9}" text-anchor="middle" font-size="11" font-weight="700" fill="#3154e6">목표 ${fmt(p.target,1)}%</text>`;const label=p.label;out+=`<text x="${x(i)}" y="${H-B+21}" text-anchor="middle" font-size="11" fill="#566b83">${esc(label)}</text><text x="${x(i)}" y="${H-B+37}" text-anchor="middle" font-size="9" fill="#96a4b4">${esc(p.start.slice(0,4))}년</text>`;if(i&&points[i-1].grain!==p.grain){const sep=(x(i-1)+x(i))/2;out+=`<line x1="${sep}" x2="${sep}" y1="${T}" y2="${H-18}" stroke="#cbd5e1" stroke-dasharray="3 5"/>`;}}
+ return out+'</svg>';
+}
+function attachTooltip(card){
+ let tip=document.getElementById('chartTooltip');if(!tip){tip=document.createElement('div');tip.id='chartTooltip';tip.setAttribute('role','tooltip');tip.hidden=true;document.body.append(tip);}
+ const hide=()=>{tip.hidden=true;};card.querySelectorAll('[data-tip]').forEach(node=>{const show=e=>{tip.textContent=node.dataset.tip;tip.hidden=false;const rect=node.getBoundingClientRect();const px=e.clientX??rect.x,py=e.clientY??rect.y;tip.style.left=Math.min(px+16,window.innerWidth-tip.offsetWidth-12)+'px';tip.style.top=Math.max(8,Math.min(py+12,window.innerHeight-tip.offsetHeight-12))+'px';};node.onmouseenter=show;node.onmousemove=show;node.onmouseleave=hide;node.onfocus=show;node.onblur=hide;});card.onmouseleave=hide;
+}
+async function downloadScrap(chart,bucket,code){try{const q={...chart.download_query,stack_items:chart.stack_items,download_bucket:bucket};if(code)q.codes=[code];const r=await fetch('/api/scrap-download',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(q)});if(!r.ok)throw Error((await r.json()).error);download(await r.blob(),'폐기현황_'+bucket.replace(/[\\/:*?"<>|]/g,'_')+'.csv');}catch(e){toast(e.message);}}
+function chartCard(chart,quantity=false){
+ const id='c'+chartIndex++,key=page+'|'+chart.title,saved=scales.get(key)||{};scales.set(id,saved);
+ const card=document.createElement('section');card.className='card chartblock';card.__reportChart=chart;card.innerHTML=`<div class="charthead"><h3>${esc(chart.title)}</h3><div class="scale">Y축 % <input type="number" step="0.1" data-scale="min" value="${saved.min??''}" placeholder="0"><span>~</span><input type="number" step="0.1" data-scale="max" value="${saved.max??''}" placeholder="자동">${quantity?'<input type="number" data-scale="qmax" placeholder="수량 최대">':''}</div></div><div class="legend">${['stack','multi'].includes(chart.kind)?chart.legend.map((k,i)=>`<span><i class="dot" style="background:${colors[i%colors.length]}"></i>${esc(k)}</span>`).join(''):'<span>폐기율 · 총폐기율 소수점 1자리</span>'}</div><div class="drawing"></div>`;
+ if(chart.points.some(p=>Number.isFinite(p.target)))card.querySelector('.legend').insertAdjacentHTML('beforeend','<span class="target-legend">┄ 목표 폐기율 (파랑)</span>');
+ if(chart.points.length)card.querySelector('.legend').insertAdjacentHTML('beforebegin','<small>표시기간: '+esc(chart.points[0].start)+' ~ '+esc(chart.points[chart.points.length-1].end)+'</small>');
+ if(chart.ranking_range)card.querySelector('.legend').insertAdjacentHTML('beforebegin','<small>WORST 선정기간: '+esc(chart.ranking_range)+'</small>');
+ const targetPoint=[...chart.points].reverse().find(p=>Number.isFinite(p.target)&&Number.isFinite(p.rate));if(targetPoint)card.querySelector('.legend').insertAdjacentHTML('afterend','<p class="goal-gap">'+esc(targetPoint.label)+' · 목표 '+fmt(targetPoint.target,1)+'% · 실적 '+fmt(targetPoint.rate,1)+'% · GAP <b class="'+(targetPoint.rate>targetPoint.target?'delta-up':'delta-down')+'">'+(targetPoint.rate>targetPoint.target?'+':'')+fmt(targetPoint.rate-targetPoint.target,2)+'%p</b></p>');
+ const draw=()=>{card.querySelector('.drawing').innerHTML=svgChart(chart,id,quantity);attachTooltip(card);};draw();
+ card.querySelectorAll('[data-scale]').forEach(input=>input.onchange=()=>{const v=input.value===''?undefined:Number(input.value),s={...(scales.get(id)||{}),[input.dataset.scale]:v};if((s.max!==undefined&&s.max<=(s.min??0))||(s.qmax!==undefined&&s.qmax<=0))return toast('축 범위를 확인하세요.');scales.set(id,s);scales.set(key,s);draw();});
+ if(chart.group_charts){const box=document.createElement('div');box.className='groupcharts';card.append(box);chart.group_charts.forEach(c=>box.append(chartCard(c)));if(chart.diagnostic)card.append(dashboardReview(chart.diagnostic));}
+ else if(chart.layer_report){card.append(layerReview(chart));}
+ else if(chart.diagnostic){card.append(diagnosticCard(chart.diagnostic));}
+ if(!chart.group_charts&&!chart.layer_report&&chart.comment){const p=document.createElement('p');p.className='chartcomment';p.textContent=chart.comment;card.append(p);}
+ return card;
+}
